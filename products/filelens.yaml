@@ -1,0 +1,67 @@
+# Product profile: everything the agents know about FileLens.
+# Facts marked TODO need confirmation from the owner.
+
+id: filelens
+name: FileLens
+type: android_app
+tagline: "A file manager for Android that shows you what's inside a file before you open or share it."
+
+links:
+  google_play: https://play.google.com/store/apps/details?id=app.com.filelens
+  source_code: https://github.com/andybuki/filelens
+  website: https://andybuki.github.io/filelens-site/   # TODO: confirm; the site is nearly empty right now
+  web_tool: https://andybuki.github.io/filelens-check/  # browser version of the photo / fake-file check
+
+play_listing:
+  title: "FileLens: EXIF & File Manager"
+  short_description: "Remove hidden GPS & metadata before sharing. File manager. No ads, no tracking."
+  languages: 15
+
+license: GPL-3.0
+price: free            # TODO: confirm, and whether there are in-app purchases
+platform: "Android 8.0+, phones, tablets, Samsung DeX"
+
+unique_selling_points:
+  - Shows hidden data before you open or share a file (GPS in photos, Office tracked changes, hidden sheets, macros, PDF JavaScript)
+  - Detects fake files by magic bytes (a .jpg that is really an APK)
+  - Safe Share strips EXIF / Office / PDF metadata in one tap, plus "Share without location" in the Android share menu
+  - Explainable risk cards and a local trust score (heuristic, not an antivirus)
+  - Browses archives (ZIP, RAR, 7z, TAR, APK, EPUB) without extracting
+  - APK inspection: permissions, signatures, trackers
+  - Full file manager: dual pane on tablets/DeX, recycle bin, vault, regex batch rename, duplicate finder, FTP/SFTP/SMB
+  - No ads, no trackers, no account, works offline, open source
+
+target_audiences:
+  - Privacy-conscious Android users (r/privacy, r/PrivacyGuides, r/degoogle)
+  - FOSS Android users (F-Droid / IzzyOnDroid, r/fossdroid)
+  - Power users who want a dual-pane commander (tablets, Samsung DeX)
+  - People who share photos online and do not want to leak their location
+  - Journalists, activists, security-minded users checking files received in chats
+  - Developers inspecting APKs, SQLite, JSON, .env files on the phone
+
+languages_markets: [en, de, ru]   # TODO: which markets matter most?
+
+competitors:
+  - Material Files
+  - Solid Explorer
+  - MiXplorer
+  - Total Commander for Android
+  - CX File Explorer
+  - Files by Google
+  - Scrambled Exif (EXIF removal)
+  - ExifEraser
+
+channels_allowed:            # where the agent may suggest activity
+  - seo_articles
+  - app_directories          # AlternativeTo, F-Droid/IzzyOnDroid, APK listing sites
+  - reddit                   # drafts only, owner posts manually
+  - forums                   # XDA etc., drafts only
+  - youtube_outreach         # drafts only
+  - press_and_blogs          # drafts only
+  - aso                      # Google Play listing suggestions
+
+rules:
+  - Never post or send anything without owner approval.
+  - Follow each community's self-promotion rules; prefer helpful answers over ads.
+  - Never invent features, reviews, download numbers or testimonials.
+  - Be honest that the trust score is heuristic and not an antivirus.
