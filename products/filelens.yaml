@@ -18,7 +18,7 @@ play_listing:
   languages: 15
 
 license: GPL-3.0
-price: free            # TODO: confirm, and whether there are in-app purchases
+price: free             # fully free, no in-app purchases
 platform: "Android 8.0+, phones, tablets, Samsung DeX"
 
 unique_selling_points:
@@ -39,7 +39,13 @@ target_audiences:
   - Journalists, activists, security-minded users checking files received in chats
   - Developers inspecting APKs, SQLite, JSON, .env files on the phone
 
-languages_markets: [en, de, ru]   # TODO: which markets matter most?
+status:
+  downloads: 71            # as of 2026-11-28
+  top_countries: {US: 10, IN: 8, YE: 7, DE: 4}
+  f_droid: false
+  izzyondroid: false
+
+languages_markets: [en, de]   # no fixed target market yet; English first (global), German second
 
 competitors:
   - Material Files
