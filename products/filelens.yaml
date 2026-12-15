@@ -9,7 +9,7 @@ tagline: "A file manager for Android that shows you what's inside a file before 
 links:
   google_play: https://play.google.com/store/apps/details?id=app.com.filelens
   source_code: https://github.com/andybuki/filelens
-  website: https://filelens.net/   # TODO: confirm; the site is nearly empty right now
+  website: https://filelens.net/   # landing page with features, screenshots and guides
   web_tool: https://check.filelens.net/  # browser version of the photo / fake-file check
 
 play_listing:
